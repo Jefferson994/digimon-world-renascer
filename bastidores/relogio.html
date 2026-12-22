@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Os amigos que testam o port acharam o relógio do jogo confuso. Ele foi redesenhado com dois ponteiros, visor digital e um robô em cima, sem perder a cara de 1999.">
+<title>O relógio difícil de ler · Bastidores · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html" aria-current="page">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Bastidores</a> / O relógio difícil de ler</p>
+<article class="artigo janela diario tema-rosa" data-abre>
+  <header class="diario-cabeca">
+    <div><span class="tag">Interface</span><time>26 nov. 2026</time>
+      <h1>O relógio difícil de ler</h1><p class="linha-fina">Os amigos que testam o port acharam o relógio do jogo confuso. Ele foi redesenhado com dois ponteiros, visor digital e um robô em cima, sem perder a cara de 1999.</p></div>
+    <figure class="polaroide"><img src="../img/bastidores/site-bastidores-relogio-depois.jpg" alt=""></figure>
+  </header>
+  <div class="texto-artigo"><p>O relógio fica no canto da tela o jogo inteiro, e é dele que depende quase tudo: a hora de comer, de dormir, de as lojas abrirem. Mesmo assim, os amigos que testam o port acharam o relógio <b>confuso</b>: era difícil saber que horas eram.</p>
+<h2 id="o-problema-do-original">O problema do original</h2>
+<p>No relógio de 1999, o único ponteiro marca os <b>minutos</b>. A hora aparece como um pontinho que anda pela borda de um mostrador dividido em cores, da noite ao dia. Bonito, mas para saber se são 14h ou 15h era preciso adivinhar.</p>
+<p>Arraste para comparar:</p>
+<figure class="comparar quadrado" style="--corte:50%;aspect-ratio:600/600">
+<img src="../img/bastidores/site-bastidores-relogio-depois.jpg" alt="Renascer"><img class="antes" src="../img/bastidores/site-bastidores-relogio-antes.jpg" alt="Original">
+<span class="lado esq">Original</span><span class="lado dir">Renascer</span><i class="alca" aria-hidden="true"></i>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar Original e Renascer"></figure>
+<h2 id="a-ilustra-o-antes-do-c-digo">A ilustração antes do código</h2>
+<p>O redesenho começou por uma ilustração, com uma especificação escrita: parecer um objeto pré-renderizado da equipe original, com metal cinza e azul, parafusos, duas campainhas douradas e um robozinho segurando a carcaça. Sem neon, sem brilho moderno.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-relogio-ilustracao.jpg" alt="A ilustração de referência do relógio novo." loading="lazy"><figcaption>A ilustração de referência do relógio novo.</figcaption></figure>
+<p>Daí saíram as regras do relógio no jogo:</p>
+<ul class="lista"><li><b>Dois ponteiros.</b> O curto dá uma volta por dia: meia-noite em cima, na lua; meio-dia embaixo, no sol. O longo marca os minutos, como o original.</li><li><b>Visor digital</b> com "HH:mm". Os números são desenhados pelo jogo na resolução do monitor, e não fazem parte da imagem.</li><li><b>Balão "Z"</b> perto do robô quando o parceiro está com sono, usando a mesma informação que o jogo já tinha.</li><li>O relógio foi separado em camadas (corpo, mostrador, ponteiro, visor e balão), para cada parte se mexer sozinha.</li></ul>
+<h2 id="n-tido-ou-com-o-pixel-do-playstation">Nítido ou com o pixel do PlayStation?</h2>
+<p>Ficou uma última dúvida: desenhar o relógio nítido, na resolução do monitor, ou com o pixel grosso do PS1, como o resto da interface original.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-relogio-nitido-ou-pixel.jpg" alt="À esquerda, nítido; à direita, com o pixel do PlayStation." loading="lazy"><figcaption>À esquerda, nítido; à direita, com o pixel do PlayStation.</figcaption></figure>
+<p>Ganhou o nítido. Quem joga sem placa de vídeo, na resolução original, continua vendo o relógio de 1999, porque ali o novo ficaria ilegível. O jogo escolhe sozinho, sem opção no menu.</p>
+<p>O relógio novo saiu na <b>versão 1.12.0</b>, junto com 888 falas novas de personalidade.</p></div>
+</article>
+<a class="proximo janela" href="personalidade.html"><span class="rotulo">Próxima história</span><b>Quando falar e, principalmente, quando calar</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Os cenários do jogo são pinturas de 1999 em baixa resolução. Ampliar com IA parecia fácil, até a grama virar &quot;tinta derramada&quot;.">
+<title>242 mapas em alta definição · Bastidores · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html" aria-current="page">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Bastidores</a> / 242 mapas em alta definição</p>
+<article class="artigo janela diario tema-rosa" data-abre>
+  <header class="diario-cabeca">
+    <div><span class="tag">Imagem</span><time>22 nov. 2026</time>
+      <h1>242 mapas em alta definição</h1><p class="linha-fina">Os cenários do jogo são pinturas de 1999 em baixa resolução. Ampliar com IA parecia fácil, até a grama virar &quot;tinta derramada&quot;.</p></div>
+    <figure class="polaroide"><img src="../img/bastidores/site-bastidores-cenarios-vila-ampliada.jpg" alt=""></figure>
+  </header>
+  <div class="texto-artigo"><p>Os Digimon e o Tamer são modelos 3D, e o port já os desenha na resolução do monitor. Os cenários são outra história: cada mapa é <b>uma pintura pronta</b>, feita em 1999 para uma TV de 320×240 pontos. Num monitor grande, essas pinturas viram um mosaico de quadradinhos.</p>
+<p>A solução foi ampliar cada mapa com inteligência artificial, quatro vezes maior. Mas a IA não é uma só.</p>
+<h2 id="qual-ia">Qual IA?</h2>
+<p>Foram testados quatro modelos do Upscayl, programa gratuito de ampliação, na mesma cena e com zoom em três pontos: os personagens, um arbusto com telhado e as árvores do fundo.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-cenarios-modelos-de-ia.jpg" alt="A mesma cena em cinco versões: a referência e os quatro modelos de IA." loading="lazy"><figcaption>A mesma cena em cinco versões: a referência e os quatro modelos de IA.</figcaption></figure>
+<p>O <b>Standard</b> ganhou: desenhou folhas onde antes havia borrões. Na tela de título, a reação foi imediata:</p>
+<blockquote class="fala"><p>“Ficou lindo”</p><cite>Jefferson</cite></blockquote>
+<h2 id="o-problema-da-grama">O problema da grama</h2>
+<p>O Standard tinha um defeito: ele <b>alisava a grama</b>. O chão, que no original tem um granulado fino, virava uma superfície lisa, "lavada, como tinta derramada".</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-cenarios-grama-quatro-jeitos.jpg" alt="A grama em quatro versões: a captura de referência, ainda em pixels, o Standard, a mistura e o High Fidelity." loading="lazy"><figcaption>A grama em quatro versões: a captura de referência, ainda em pixels, o Standard, a mistura e o High Fidelity.</figcaption></figure>
+<p>A primeira ideia foi uma mistura: o Standard nas folhas e outro modelo, o High Fidelity, só na grama. Parecia ótimo, até a descoberta de que o teste tinha sido feito numa captura de tela já processada por outro programa. Nos cenários de verdade, tirados do disco, o High Fidelity deixava a grama "em bolinhas".</p>
+<p>A solução final foi outra: o Standard em tudo e, onde ele alisou, <b>o grão do próprio original</b> devolvido por cima. A textura da grama de 1999 volta, agora sobre a pintura ampliada.</p>
+<p>Arraste para comparar a vila do Jijimon, no mesmo instante do jogo:</p>
+<figure class="comparar" style="--corte:50%;aspect-ratio:1152/648">
+<img src="../img/bastidores/site-bastidores-cenarios-vila-ampliada.jpg" alt="Ampliado"><img class="antes" src="../img/bastidores/site-bastidores-cenarios-vila-original.jpg" alt="Original">
+<span class="lado esq">Original</span><span class="lado dir">Ampliado</span><i class="alca" aria-hidden="true"></i>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar Original e Ampliado"></figure>
+<h2 id="a-ilha-inteira">A ilha inteira</h2>
+<p>Depois do teste na File City, vieram os <b>242 mapas</b> do jogo: 5.195 blocos de imagem e 467 áreas de objetos, cerca de 430 MB. No caminho apareceram defeitos que só se veem em escala:</p>
+<ul class="lista"><li><b>Emendas retas</b> no meio de alguns mapas. O programa cortava a imagem em pedaços para ampliar e as junções ficavam visíveis. A solução foi ampliar cada mapa de uma vez só.</li><li><b>Contornos pontilhados</b> em plantas da frente do cenário, porque o jogo usa um "preto meio transparente" para o vazio. Ele passou a ser tratado como vazio de verdade.</li><li><b>Cor um pouco mais escura:</b> o Standard escurece a imagem em cerca de 7%, e cada mapa tem a cor média corrigida.</li></ul>
+<p>Tarde, noite e as transições continuam funcionando: o jogo troca as cores do cenário ao longo do dia, e a versão ampliada acompanha a troca.</p>
+<p>Os cenários ampliados saíram na <b>versão 1.2.0</b>, em 22 de novembro de 2026.</p></div>
+</article>
+<a class="proximo janela" href="cena-de-evolucao.html"><span class="rotulo">Próxima história</span><b>A cena de evolução, com trilha própria</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Restos de desenvolvimento, erros que passaram em 1999 e detalhes que só aparecem lendo o jogo por dentro.">
+<title>Curiosidades do código · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Curiosidades do código</p>
+<div class="leitura">
+<article class="artigo janela tema-roxo" data-abre>
+  <figure class="banner"><img src="../img/capturas/nevoa.jpg" alt=""></figure>
+  <span class="tag">Curiosidades</span><span class="conferido">Conferido no código</span>
+  <h1>Curiosidades do código</h1>
+  <p class="linha-fina">Restos de desenvolvimento, erros que passaram em 1999 e detalhes que só aparecem lendo o jogo por dentro.</p>
+  <div class="texto-artigo"><p>O port foi construído sobre o código do jogo reconstruído em C. Lendo esse código linha por linha, aparecem coisas que ninguém via jogando.</p>
+<h2 id="o-dia-31-que-n-o-existe">O dia 31 que não existe</h2>
+<p>O mês do Digimon World tem 30 dias. O relógio normal vira do dia 30 direto para o dia 1. O treino, porém, usa <b>outra conta</b> para avançar o tempo e só vira o mês depois do dia 31. Quem treinava na virada do dia 30 via um <b>dia 31</b> no status, e a virada de mês feita pelo treino pulava a regra do nível de Tamer.</p>
+<aside class="caixa port"><span class="rotulo">No port</span><p>Corrigido: o treino vira o mês igual ao relógio, com a mesma regra do nível de Tamer.</p></aside>
+<h2 id="a-sala-de-aula-que-olha-para-a-cachoeira">A sala de aula que olha para a cachoeira</h2>
+<p>O bônus permanente de treino de bebê da sala de aula lê o contador da cachoeira. Os detalhes estão em <a href="treino-por-dentro.html">O que muda o ganho de um treino</a>.</p>
+<h2 id="um-weregarurumon-sem-est-gio">Um WereGarurumon sem estágio</h2>
+<p>O WereGarurumon está na lista de espécies com tudo o que um parceiro precisa, mas com estágio <b>zero</b>. Nenhuma rota leva até ele. É um resto de uma ideia que não foi até o fim.</p>
+<h2 id="glacial-blast-a-t-cnica-sem-dono">Glacial Blast, a técnica sem dono</h2>
+<p>A técnica <b>Glacial Blast</b> existe na lista de golpes, com poder e animação, mas <b>nenhuma espécie</b> da versão americana tem essa técnica na lista. Nenhum Digimon consegue usá-la.</p>
+<h2 id="o-metalgreymon-v-rus">O MetalGreymon é Vírus</h2>
+<p>O MetalGreymon do Digimon World 1 é o azul, e o jogo o registra como <b>Vírus</b>. O Greymon que o origina é Vacina.</p>
+<aside class="caixa port"><span class="rotulo">No port</span><p>Por isso o port trouxe um MetalGreymon laranja novo, <b>Vacina</b>, que vem do Greymon e chega ao WarGreymon. O azul continua no jogo, igual ao original.</p></aside>
+<h2 id="a-vida-padr-o-de-15-dias">A vida padrão é de 15 dias</h2>
+<p>Todo parceiro que nasce de um ovo começa com <b>360 horas</b> de vida, 15 dias de jogo, com Obediência e Alegria em 50.</p>
+<h2 id="tristeza-encurta-a-vida">Tristeza encurta a vida</h2>
+<p>A cada 4 horas de jogo, se a Alegria estiver <b>abaixo de 80</b>, o parceiro perde vida extra além do tempo normal:</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Alegria</th><th class="n">Vida perdida a mais a cada 4 h</th></tr></thead><tbody><tr><td class="">de 31 a 79</td><td class="n">1 h</td></tr><tr><td class="">de −19 a 30</td><td class="n">2 h</td></tr><tr><td class="">de −69 a −20</td><td class="n">3 h</td></tr><tr><td class="">−70 ou menos</td><td class="n">4 h</td></tr></tbody></table></div>
+<p>Um parceiro que passa a vida com Alegria baixa pode perder dias inteiros.</p></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/clock.c, decomp/src/trn/trn_reward.c, decomp/src/main/partner_impl.c — initializeReincarnatedPartner, decomp/include/dw/move.h</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li aria-current="page"><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="descuidos.html"><span class="rotulo">Próximo</span><b>O que conta como descuido</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

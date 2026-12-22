@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Numemon, Sukamon, Nanimon, Kunemon, Airdramon, Ninjamon, Monochromon, Coelamon e Vademon: a regra exata de cada uma.">
+<title>As evoluções que não estão na Tabela · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / As evoluções que não estão na Tabela</p>
+<div class="leitura">
+<article class="artigo janela tema-laranja" data-abre>
+  <figure class="banner"><img src="../img/capturas/caverna.jpg" alt=""></figure>
+  <span class="tag">Evolução</span><span class="conferido">Conferido no código</span>
+  <h1>As evoluções que não estão na Tabela</h1>
+  <p class="linha-fina">Numemon, Sukamon, Nanimon, Kunemon, Airdramon, Ninjamon, Monochromon, Coelamon e Vademon: a regra exata de cada uma.</p>
+  <div class="texto-artigo"><p>Fora das rotas normais, o jogo tem uma lista curta de evoluções com regra própria. Algumas dependem de sorte, outras de um momento muito específico. Esta é a lista completa, do jeito que está no código.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Vira</th><th class="">Quem pode</th><th class="">Quando o jogo testa</th><th class="">Condição</th><th class="n">Chance</th></tr></thead><tbody><tr><td class=""><b>Sukamon</b></td><td class="">Qualquer um (menos o próprio Sukamon)</td><td class="">Na hora de evoluir</td><td class="">Barra de vírus em <b>16</b></td><td class="n">sempre</td></tr><tr><td class=""><b>Numemon</b></td><td class="">Qualquer Novato</td><td class="">Ao completar o tempo</td><td class=""><b>96 h</b> no estágio e nenhum Campeão servindo</td><td class="n">sempre</td></tr><tr><td class=""><b>Nanimon</b></td><td class="">Qualquer Novato</td><td class="">Depois de repreender</td><td class="">Obediência <b>0</b> e Alegria <b>−100</b> antes da bronca</td><td class="n">sempre</td></tr><tr><td class=""><b>Kunemon</b></td><td class="">Koromon, Tsunomon, Tokomon ou Tanemon</td><td class="">Ao acordar</td><td class="">Acordar no mapa 1 do jogo (MAYO02, que aparece como Amida Forest)</td><td class="n">50%</td></tr><tr><td class=""><b>Airdramon</b></td><td class="">Birdramon ou Seadramon</td><td class="">Ao acordar</td><td class="">Obediência <b>100</b>, Alegria <b>100</b> e cansaço <b>0</b></td><td class="n">30%</td></tr><tr><td class=""><b>Ninjamon</b></td><td class="">Vegiemon</td><td class="">Ao acordar</td><td class=""><b>50</b> lutas ou mais e Obediência <b>100</b></td><td class="n">30%</td></tr><tr><td class=""><b>Monochromon</b></td><td class="">Drimogemon</td><td class="">Ao acordar</td><td class="">Defesa <b>500</b> ou mais e Obediência <b>100</b></td><td class="n">30%</td></tr><tr><td class=""><b>Coelamon</b></td><td class="">Whamon ou Shellmon</td><td class="">Depois de elogiar ou repreender</td><td class="">Exatamente <b>200 h</b> no estágio</td><td class="n">30%</td></tr><tr><td class=""><b>Vademon</b></td><td class="">Qualquer Campeão</td><td class="">Depois de elogiar ou repreender, e sozinho às 360 h</td><td class=""><b>240 h</b> ou mais no estágio</td><td class="n">50%</td></tr></tbody></table></div>
+<h2 id="detalhes-que-fazem-diferen-a">Detalhes que fazem diferença</h2>
+<ul class="lista"><li><b>A chance é sorteada uma vez por teste.</b> Se não sair o Airdramon nesta manhã, a próxima chance é no próximo despertar com as mesmas condições.</li><li><b>Coelamon tem uma janela de uma hora só.</b> O jogo pede o estágio em exatamente 200 h: elogie ou repreenda o Whamon ou o Shellmon durante essa hora.</li><li><b>Vademon é um seguro.</b> Um Campeão velho, com 240 h no estágio, pode virar Vademon a cada elogio ou bronca. Às 360 h, o jogo faz o teste sozinho.</li><li><b>O Nanimon exige os dois extremos.</b> Obediência zerada e Alegria no fundo do poço ao mesmo tempo, e então uma bronca.</li></ul>
+<aside class="caixa port"><span class="rotulo">No port</span><p>O Centarumon da clínica ganhou uma opção nova: por 1.000 bits, tira até 4 pontos da barra de vírus. Dá para escapar do Sukamon pagando.</p></aside></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/evolution.c — SPECIAL_ROUTES, matchesSpecialRoute; decomp/src/main/partner.c (despertar); decomp/src/main/partner_impl.c — handlePraiseScold</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li aria-current="page"><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="elogiar-e-repreender.html"><span class="rotulo">Próximo</span><b>Elogiar e repreender, em números</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Três condições, um sorteio e a ordem das especialidades. Por que o seu parceiro nunca aprende aquele golpe.">
+<title>Como se aprende uma técnica · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Como se aprende uma técnica</p>
+<div class="leitura">
+<article class="artigo janela tema-laranja" data-abre>
+  <figure class="banner"><img src="../img/capturas/dino-fundo.jpg" alt=""></figure>
+  <span class="tag">Batalha</span><span class="conferido">Conferido no código</span>
+  <h1>Como se aprende uma técnica</h1>
+  <p class="linha-fina">Três condições, um sorteio e a ordem das especialidades. Por que o seu parceiro nunca aprende aquele golpe.</p>
+  <div class="texto-artigo"><p>No fim de cada batalha, o jogo olha as técnicas usadas na luta. Para cada uma, confere:</p>
+<ul class="lista"><li>o parceiro <b>ainda não sabe</b> a técnica;</li><li>o elemento dela é uma das <b>especialidades</b> da espécie;</li><li>ela está na <b>lista da espécie</b>, aquela que aparece na ficha da <a href="../digidex/index.html">Digidex</a>.</li></ul>
+<p>Se faltar uma das três, a chance é zero, para sempre. Só depois vem o sorteio. Passando em mais de uma, ele aprende <b>apenas uma</b> por batalha.</p>
+<h2 id="a-ordem-das-especialidades-importa">A ordem das especialidades importa</h2>
+<p>Cada Digimon tem até três especialidades, em ordem. A mesma técnica é bem mais fácil para quem a tem como <b>primeira</b>:</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Técnica</th><th class="n">1ª especialidade</th><th class="n">2ª</th><th class="n">3ª</th></tr></thead><tbody><tr><td class="">Power Crane</td><td class="n">40%</td><td class="n">30%</td><td class="n">22%</td></tr><tr><td class="">Static Elect</td><td class="n">36%</td><td class="n">21%</td><td class="n">17%</td></tr><tr><td class="">Metal Sprinter</td><td class="n">35%</td><td class="n">27%</td><td class="n">18%</td></tr><tr><td class="">Spit Fire</td><td class="n">30%</td><td class="n">22%</td><td class="n">15%</td></tr><tr><td class="">Sonic Jab</td><td class="n">26%</td><td class="n">19%</td><td class="n">14%</td></tr><tr><td class="">Meltdown</td><td class="n">14%</td><td class="n">6%</td><td class="n">nunca</td></tr><tr><td class="">Ult Poop Hell</td><td class="n">9%</td><td class="n">7%</td><td class="n">nunca</td></tr></tbody></table></div>
+<p>As mais fortes de cada elemento são impossíveis para quem tem aquele elemento só em terceiro lugar. A tabela inteira está no <a href="../tecnicas/index.html">catálogo de técnicas</a>.</p>
+<h2 id="evoluir-tamb-m-ensina">Evoluir também ensina</h2>
+<p>Ao evoluir, o parceiro ganha uma técnica da especialidade <b>principal</b> da forma nova. O jogo escolhe, em geral, a <b>mais fraca</b> da lista. É um empurrão, não um prêmio.</p>
+<h2 id="o-treino-tamb-m">O treino também</h2>
+<p>Uma sessão de treino pode terminar com uma técnica nova. O jogo procura, em cada especialidade, a próxima da fila que o parceiro ainda não sabe e fica com a de maior chance.</p></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/battle_ui.c — battleMoveLearning; decomp/src/evl/evl.c; decomp/src/trn/trn_reward.c — TRN_tryLearnMove; tabela MOVE_LEARN_CHANCES</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li aria-current="page"><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="relogio-da-vila.html"><span class="rotulo">Próximo</span><b>O relógio de File City</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

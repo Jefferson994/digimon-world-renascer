@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Espécie, estágio, o bônus permanente dos bebês (e o erro da sala de aula), o Trn. Manual e o cansaço.">
+<title>O que muda o ganho de um treino · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / O que muda o ganho de um treino</p>
+<div class="leitura">
+<article class="artigo janela tema-azul" data-abre>
+  <figure class="banner"><img src="../img/capturas/floresta.jpg" alt=""></figure>
+  <span class="tag">Treino</span><span class="conferido">Conferido no código</span>
+  <h1>O que muda o ganho de um treino</h1>
+  <p class="linha-fina">Espécie, estágio, o bônus permanente dos bebês (e o erro da sala de aula), o Trn. Manual e o cansaço.</p>
+  <div class="texto-artigo"><p>Cada aparelho do Green Gym tem um ganho base. Em cima dele, o jogo aplica uma série de multiplicadores. Eles se somam um sobre o outro.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Fator</th><th class="">Efeito</th></tr></thead><tbody><tr><td class="">Perfil de treino da espécie</td><td class="">Cada espécie rende <b>80%, 90%, 100% ou 110%</b> em cada aparelho. É o "esse Digimon é bom de Defesa".</td></tr><tr><td class="">Estágio</td><td class="">Bebê e Treino <b>×0,9</b> · Novato <b>×1,0</b> · Campeão <b>×1,1</b> · Ultimate e Mega <b>×1,2</b></td></tr><tr><td class="">Aparelho treinado 10 vezes por um bebê</td><td class=""><b>×1,2</b> para sempre (veja abaixo)</td></tr><tr><td class="">Marcas da aventura</td><td class="">Duas marcas que o jogo liga durante a aventura dão <b>×1,2</b> cada: uma vale para a pedra, a luva e a cachoeira; a outra para a árvore, a corrida e a sala de aula</td></tr><tr><td class="">Trn. Manual na bolsa</td><td class=""><b>×1,1</b></td></tr><tr><td class="">Cansaço em 100</td><td class="">Tudo vira <b>1</b>. Treinar exausto não serve para nada.</td></tr></tbody></table></div>
+<h2 id="o-b-nus-permanente-dos-beb-s">O bônus permanente dos bebês</h2>
+<p>Cada vez que um Bebê ou um Treino usa um aparelho, o jogo soma 1 num contador <b>daquele aparelho</b>. Quando o contador chega a <b>10</b>, aquele aparelho passa a render <b>20% a mais para todos os parceiros, para sempre</b>. O contador não zera quando o parceiro morre e renasce.</p>
+<p>Vale a pena: no começo de cada geração, enquanto o parceiro é pequeno, complete os 10 treinos nos aparelhos que ainda faltam.</p>
+<aside class="caixa codigo"><span class="rotulo">No código original</span><p><b>O erro da sala de aula.</b> A sala de aula conta os treinos no contador dela, mas, na hora de dar o bônus, <b>lê o contador da cachoeira</b>. No jogo original, a sala de aula só ganha os 20% depois de 10 treinos de bebê <b>na cachoeira</b>. Os 10 treinos de bebê na própria sala não fazem efeito nenhum.</p></aside>
+<h2 id="por-que-o-normal-s-vezes-rende-menos-que-a-roleta">Por que o Normal às vezes rende menos que a roleta</h2>
+<p>O treino Normal usa fator 10. A roleta do Bonus Try paga 5 sem combinação (metade), 20 com três símbolos iguais de outro atributo, 40 com três do atributo treinado e 100 com três símbolos especiais. Os detalhes estão em <a href="roleta-do-bonus-try.html">A roleta do Bonus Try</a>.</p></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/trn/trn_reward.c — TRN_calculateTrainingMultiplier; decomp/src/trn/trn_hp.c, trn_mp.c, trn_off.c, trn_def.c, trn_speed.c, trn_brain.c</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li aria-current="page"><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="roleta-do-bonus-try.html"><span class="rotulo">Próximo</span><b>A roleta do Bonus Try</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Quanto cada comando mexe na Obediência e na Alegria, e por que a bronca logo depois de uma recusa vale quatro vezes mais.">
+<title>Elogiar e repreender, em números · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Elogiar e repreender, em números</p>
+<div class="leitura">
+<article class="artigo janela tema-verde" data-abre>
+  <figure class="banner"><img src="../img/capturas/vila.jpg" alt=""></figure>
+  <span class="tag">Cuidados</span><span class="conferido">Conferido no código</span>
+  <h1>Elogiar e repreender, em números</h1>
+  <p class="linha-fina">Quanto cada comando mexe na Obediência e na Alegria, e por que a bronca logo depois de uma recusa vale quatro vezes mais.</p>
+  <div class="texto-artigo"><p>Os dois comandos mexem nas mesmas duas barras, em sentidos opostos. A Obediência vai de <b>0 a 100</b>; a Alegria, de <b>−100 a 100</b>.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Comando</th><th class="n">Obediência</th><th class="n">Alegria</th></tr></thead><tbody><tr><td class="">Repreender</td><td class="n"><b>+2</b></td><td class="n"><b>−10</b></td></tr><tr><td class="">Repreender logo depois de uma recusa</td><td class="n"><b>+8</b></td><td class="n">—</td></tr><tr><td class="">Elogiar</td><td class="n"><b>−5</b></td><td class="n"><b>+2</b>, mais um décimo da Obediência</td></tr></tbody></table></div>
+<h2 id="o-elogio-rende-mais-num-digimon-obediente">O elogio rende mais num Digimon obediente</h2>
+<p>O ganho de Alegria do elogio é <b>2 + Obediência ÷ 10</b>. Com Obediência 90, um elogio dá +11 de Alegria. Com Obediência 10, só +3. Por isso a ordem importa: primeiro suba a Obediência, depois elogie.</p>
+<h2 id="a-bronca-na-hora-certa">A bronca na hora certa</h2>
+<p>Quando o parceiro recusa um item, uma bronca <b>logo em seguida</b> sobe a Obediência em <b>+8</b> em vez de +2. Vale uma vez por recusa: a próxima bronca volta ao normal.</p>
+<aside class="caixa codigo"><span class="rotulo">No código original</span><p>Nesse caso, o código original esquece de dizer quanto a Alegria muda. O valor que sobra é um resto de memória da conta anterior. É um descuido de programação da época, não uma regra pensada.</p></aside>
+<h2 id="elogiar-e-repreender-tamb-m-disparam-evolu-es">Elogiar e repreender também disparam evoluções</h2>
+<p>Depois da animação de elogio ou de bronca, o jogo confere as evoluções especiais do momento. É assim que nascem o <b>Nanimon</b>, o <b>Coelamon</b> e o <b>Vademon</b>. Veja <a href="evolucoes-especiais.html">As evoluções que não estão na Tabela</a>.</p></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/partner_impl.c — handlePraiseScold, tickConditionBoundaries</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li aria-current="page"><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="treino-por-dentro.html"><span class="rotulo">Próximo</span><b>O que muda o ganho de um treino</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="De onde vêm, quanto tempo você tem e por que uma atadura às vezes cura doença.">
+<title>Machucado e doente · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Machucado e doente</p>
+<div class="leitura">
+<article class="artigo janela tema-verde" data-abre>
+  <figure class="banner"><img src="../img/capturas/freezeland.jpg" alt=""></figure>
+  <span class="tag">Cuidados</span><span class="conferido">Conferido no código</span>
+  <h1>Machucado e doente</h1>
+  <p class="linha-fina">De onde vêm, quanto tempo você tem e por que uma atadura às vezes cura doença.</p>
+  <div class="texto-artigo"><p>São dois estados diferentes, e um leva ao outro.</p>
+<h2 id="como-ele-se-machuca">Como ele se machuca</h2>
+<p>Só depois de uma batalha, e a conta é direta: <b>cansaço menos a porcentagem de HP que sobrou</b>. O resultado é a chance, em cem, de sair machucado.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="n">Cansaço</th><th class="n">HP que sobrou</th><th class="n">Chance</th></tr></thead><tbody><tr><td class="n">30</td><td class="n">60%</td><td class="n">zero</td></tr><tr><td class="n">50</td><td class="n">20%</td><td class="n">30%</td></tr><tr><td class="n">80</td><td class="n">10%</td><td class="n">70%</td></tr></tbody></table></div>
+<p>Um parceiro descansado quase nunca se machuca, mesmo apanhando muito. Lutar cansado é o perigo de verdade.</p>
+<h2 id="como-ele-adoece">Como ele adoece</h2>
+<ul class="lista"><li><b>Ficar 12 horas machucado</b> sem tratamento.</li><li><b>Ficar 10 horas acordado com sono.</b> Dormir zera essa conta. Passou disso, é quase certo que ele adoeça na hora seguinte.</li><li><b>Passar mais de 10 horas</b> numa região de que a espécie não gosta.</li><li><b>Comer o que não deve</b>: a Carne mofada adoece sempre; o Cogum. feliz, 30% das vezes.</li></ul>
+<h2 id="o-rel-gio-de-12-horas">O relógio de 12 horas</h2>
+<p>Doente, o parceiro perde a cada hora 10 de Alegria e 5 de Obediência, e ganha 5 de cansaço. Se completar <b>12 horas</b> assim, ele <b>perde uma vida</b>.</p>
+<h2 id="o-que-cura">O que cura</h2>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Item</th><th class="">Machucado</th><th class="">Doente</th></tr></thead><tbody><tr><td class="">Atadura</td><td class="">sempre</td><td class=""><b>2 vezes em 10</b></td></tr><tr><td class="">Remédio</td><td class="">sempre</td><td class="">sempre</td></tr></tbody></table></div>
+<p>A descrição da Atadura não promete curar doença, mas o código tenta. Numa emergência, vale a aposta.</p>
+<aside class="caixa codigo"><span class="rotulo">No código original</span><p>A doença por falta de sono deveria ser um sorteio que piora com o cansaço. Só que a conta dá um número <b>negativo</b> e o jogo o guarda num espaço que não aceita negativos: ele vira um número enorme. Resultado: o parceiro descansado adoece com certeza, e só um quase exausto, com 95 ou mais de cansaço, escapa.</p></aside>
+<p>O cansaço tem um tropeço parecido:</p>
+<aside class="caixa codigo"><span class="rotulo">No código original</span><p>O cansaço depois da batalha deveria subir conforme o MP gasto. A conta original tem um erro de arredondamento e só soma esse extra se o MP terminar em <b>zero</b>. Com 1 de MP sobrando, é como se ele não tivesse gastado nada.</p></aside></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/battle_ui.c — handleBattleInjury; decomp/src/main/partner_impl.c — tickSicknessMechanics, handlePostBattleTiredness; decomp/src/main/item.c — handleMedicineHealing</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li aria-current="page"><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="conta-do-dano.html"><span class="rotulo">Próximo</span><b>A conta do dano</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

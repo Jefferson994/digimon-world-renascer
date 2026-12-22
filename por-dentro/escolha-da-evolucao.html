@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Os quatro grupos, a regra dos 3 de 4, o desempate pela média e a preferência por Digimon que você ainda não criou.">
+<title>Como o jogo escolhe a evolução · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Como o jogo escolhe a evolução</p>
+<div class="leitura">
+<article class="artigo janela tema-laranja" data-abre>
+  <figure class="banner"><img src="../img/capturas/neve.jpg" alt=""></figure>
+  <span class="tag">Evolução</span><span class="conferido">Conferido no código</span>
+  <h1>Como o jogo escolhe a evolução</h1>
+  <p class="linha-fina">Os quatro grupos, a regra dos 3 de 4, o desempate pela média e a preferência por Digimon que você ainda não criou.</p>
+  <div class="texto-artigo"><p>Quando o parceiro completa o tempo do estágio, o jogo passa pela lista de destinos possíveis, <b>na ordem em que eles estão gravados</b>. Cada destino é avaliado em quatro grupos de exigências. Basta cumprir <b>3 dos 4</b>: nenhum grupo é obrigatório sozinho.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Grupo</th><th class="">O que o jogo confere</th></tr></thead><tbody><tr><td class="">Cuidado</td><td class="">Quantos descuidos o parceiro acumulou no estágio. Quase sempre é um teto ("no máximo 1"); alguns destinos pedem um mínimo.</td></tr><tr><td class="">Peso</td><td class="">O peso tem que estar numa faixa de <b>5 G para cada lado</b> do valor pedido. Pedido 30 G vale de 25 a 35 G.</td></tr><tr><td class="">Atributos</td><td class="">Todos os atributos pedidos precisam estar no valor ou acima. HP e MP são comparados em dezenas: "100 de HP" na tabela do jogo são 1.000 de HP.</td></tr><tr><td class="">Bônus</td><td class="">Basta <b>um</b> dos itens: ter sido uma espécie específica, Obediência, Alegria, número de lutas ou número de técnicas aprendidas.</td></tr></tbody></table></div>
+<h2 id="do-treino-para-o-novato-diferente">Do Treino para o Novato é diferente</h2>
+<p>Para virar Novato, os atributos não têm valor mínimo. O jogo olha <b>qual atributo está mais alto</b> no parceiro e compara com os atributos que cada Novato aceita. Se o maior atributo do seu Tokomon for Velocidade, só passam no grupo de atributos os Novatos que aceitam Velocidade.</p>
+<aside class="caixa port"><span class="rotulo">No port</span><p>O jogo original só aceitava o <b>primeiro</b> atributo empatado no maior valor. Com dois atributos empatados no topo, um deles era ignorado sem aviso. No port, qualquer atributo empatado no maior valor conta.</p></aside>
+<h2 id="quando-mais-de-um-destino-serve">Quando mais de um destino serve</h2>
+<p>Do Treino para o Novato, ganha o destino com <b>mais grupos cumpridos</b>. Do Novato em diante, o critério muda: entre os destinos que passaram, vence o que tiver a <b>maior média dos atributos que ele mesmo pede</b>. Um Campeão que pede só Ataque e Defesa é comparado pela média desses dois; outro que pede os quatro atributos de combate, pela média dos quatro.</p>
+<p>Se ainda assim houver empate exato, fica o destino que aparece <b>primeiro na lista</b> do jogo.</p>
+<h2 id="o-jogo-prefere-o-que-voc-ainda-n-o-criou">O jogo prefere o que você ainda não criou</h2>
+<p>Existe uma regra que quase ninguém conhece: o jogo guarda quais espécies você já criou e <b>dá preferência às que ainda faltam</b>.</p>
+<ul class="lista"><li>Um destino já criado <b>nunca passa na frente</b> de um destino novo que apareceu antes dele na lista: o jogo nem o avalia.</li><li>Do Treino para o Novato, um destino novo ainda ganha <b>1 ponto extra</b> contra um já criado que estava na frente.</li><li>Do Novato em diante esse ponto extra não existe: se a espécie já criada vier primeiro na lista, a nova só ganha se tiver a média de atributos maior.</li></ul>
+<p>Na prática: com o mesmo cuidado, o segundo parceiro da mesma linha tende a virar um Digimon diferente do primeiro.</p>
+<h2 id="quando-nada-serve">Quando nada serve</h2>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Estágio</th><th class="">O que acontece</th></tr></thead><tbody><tr><td class="">Treino</td><td class="">O parceiro segue no estágio até algum Novato servir.</td></tr><tr><td class="">Novato</td><td class="">A partir de <b>96 h no estágio</b>, se nenhum Campeão servir, ele vira <b>Numemon</b>.</td></tr><tr><td class="">Campeão</td><td class="">Segue Campeão. Não existe "Numemon do Campeão".</td></tr></tbody></table></div>
+<aside class="caixa port"><span class="rotulo">No port</span><p>O Hagurumon tem a sua própria reserva: com 96 h no estágio e nenhum Campeão servindo, ele vira <b>Geremon</b> em vez de Numemon.</p></aside></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/evolution.c — assessEvolution, chooseNaturalEvolution, getRookieEvolutionTarget</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li aria-current="page"><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="evolucoes-especiais.html"><span class="rotulo">Próximo</span><b>As evoluções que não estão na Tabela</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

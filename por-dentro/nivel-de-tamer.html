@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Herança de atributos, técnicas que sobrevivem e as regras exatas para subir. Mais o que o port mudou.">
+<title>Para que serve o nível de Tamer · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / Para que serve o nível de Tamer</p>
+<div class="leitura">
+<article class="artigo janela tema-rosa" data-abre>
+  <figure class="banner"><img src="../img/capturas/casa-jijimon.jpg" alt=""></figure>
+  <span class="tag">Vida e renascimento</span><span class="conferido">Conferido no código</span>
+  <h1>Para que serve o nível de Tamer</h1>
+  <p class="linha-fina">Herança de atributos, técnicas que sobrevivem e as regras exatas para subir. Mais o que o port mudou.</p>
+  <div class="texto-artigo"><p>O nível de Tamer aparece no status, de 0 a 10, e quase ninguém sabe o que ele faz. São duas coisas, e as duas pesam muito em quem joga várias gerações.</p>
+<h2 id="heran-a-de-atributos">Herança de atributos</h2>
+<p>Quando o parceiro morre <b>de velhice</b> (o tempo de vida acaba), o próximo nasce com uma parte dos atributos do anterior. A parte é exatamente o nível de Tamer em porcentagem: nível 10 passa <b>10%</b> de cada atributo para o filho.</p>
+<p>Um Ultimate com 999 de Ataque, num Tamer nível 10, deixa um bebê com quase 100 de Ataque a mais logo ao nascer.</p>
+<p>Morte por outros motivos não deixa herança.</p>
+<h2 id="t-cnicas-que-sobrevivem">Técnicas que sobrevivem</h2>
+<p>Quando as vidas do parceiro acabam, o jogo apaga uma parte das técnicas aprendidas. A parte apagada é <b>(10 − nível) × 2 %</b> das técnicas, arredondada:</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="n">Nível de Tamer</th><th class="n">Técnicas perdidas</th></tr></thead><tbody><tr><td class="n">0</td><td class="n">20%</td></tr><tr><td class="n">5</td><td class="n">10%</td></tr><tr><td class="n">10</td><td class="n">nenhuma</td></tr></tbody></table></div>
+<h2 id="como-subir">Como subir</h2>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Quando</th><th class="n">Chance de subir 1 nível</th></tr></thead><tbody><tr><td class="">Evoluir para Ultimate</td><td class="n">100%</td></tr><tr><td class="">Evoluir para Campeão</td><td class="n">20%</td></tr><tr><td class="">Virar o mês com Alegria em 100</td><td class="n">5%</td></tr></tbody></table></div>
+<h2 id="como-cair-no-original">Como cair, no original</h2>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Quando</th><th class="n">Chance de cair 1 nível</th></tr></thead><tbody><tr><td class="">Virar o mês com Alegria negativa</td><td class="n">10%</td></tr><tr><td class="">Usar os chips DV A, DV D ou DV E</td><td class="n">10%</td></tr><tr><td class="">Cocô fora do banheiro</td><td class="n">1%</td></tr><tr><td class="">Passar a noite sem dormir</td><td class="n">1%</td></tr></tbody></table></div>
+<aside class="caixa port"><span class="rotulo">No port</span><p>No port, o nível de Tamer <b>começa em 5</b> e <b>só sobe</b>: as quedas da tabela acima não acontecem mais. Saves de antes da versão 1.17.1 receberam o nível 10 uma vez. O sorteio continua sendo feito como no original, para não mudar a sorte do resto do jogo.</p></aside></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/tamer.c — addTamerLevel; decomp/src/main/partner_impl.c — setReincarnateStats; decomp/src/main/script_common.c; decomp/src/main/clock.c; decomp/src/evl/evl.c; decomp/src/main/item.c</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li aria-current="page"><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="hora-de-dormir.html"><span class="rotulo">Próximo</span><b>A hora de dormir de cada Digimon</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="São só três coisas, e uma delas depende de quanto o parceiro comeu. A lista exata, com o que cada uma custa.">
+<title>O que conta como descuido · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html" aria-current="page">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Por dentro do jogo</a> / O que conta como descuido</p>
+<div class="leitura">
+<article class="artigo janela tema-verde" data-abre>
+  <figure class="banner"><img src="../img/capturas/vila.jpg" alt=""></figure>
+  <span class="tag">Cuidados</span><span class="conferido">Conferido no código</span>
+  <h1>O que conta como descuido</h1>
+  <p class="linha-fina">São só três coisas, e uma delas depende de quanto o parceiro comeu. A lista exata, com o que cada uma custa.</p>
+  <div class="texto-artigo"><p>Os descuidos pesam na evolução: quase todo Campeão e Ultimate pede <b>no máximo</b> um certo número deles. Muita gente acha que qualquer balão ignorado conta. No código, só três coisas somam descuido.</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Situação</th><th class="n">Descuido</th><th class="">Custa também</th></tr></thead><tbody><tr><td class="">Fazer cocô fora do banheiro</td><td class="n"><b>+1</b></td><td class="">Alegria −10, Obediência −5</td></tr><tr><td class="">Passar a noite inteira com sono, sem dormir</td><td class="n"><b>+1</b></td><td class="">O jogo considera a noite perdida</td></tr><tr><td class="">Deixar a fome passar sem comer, com a energia baixa</td><td class="n"><b>+1</b></td><td class="">—</td></tr></tbody></table></div>
+<h2 id="a-fome-s-conta-se-ele-estiver-fraco">A fome só conta se ele estiver fraco</h2>
+<p>Quando a comida da barriga acaba, aparece o balão de fome. O parceiro espera <b>1 hora e meia</b> de jogo. Se ninguém o alimentar, o balão some sozinho e o jogo confere a <b>energia</b> do parceiro, que sobe quando ele come e cai com as horas. Só conta descuido se a energia estiver <b>abaixo do mínimo da espécie</b>.</p>
+<p>Na prática: um parceiro bem alimentado pode pular uma refeição sem descuido. Um parceiro que já vinha comendo pouco, não.</p>
+<h2 id="o-sono-custa-antes-de-virar-descuido">O sono custa antes de virar descuido</h2>
+<p>O descuido do sono só chega quando a hora de acordar passa e ele <b>não dormiu nada</b>. Antes disso, o sono ignorado já vai cobrando:</p>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Estágio</th><th class="">Enquanto está com sono e acordado</th></tr></thead><tbody><tr><td class="">Bebê</td><td class="">Alegria −1 e Obediência −1 a cada 10 minutos</td></tr><tr><td class="">Treino</td><td class="">Alegria −1 e Obediência −1 a cada 15 minutos</td></tr><tr><td class="">Novato em diante</td><td class="">Alegria −2 e Obediência −4 a cada hora</td></tr></tbody></table></div>
+<p>Cada hora acordado com sono também soma no contador de doença.</p>
+<h2 id="o-banheiro">O banheiro</h2>
+<p>O cocô no chão é o descuido mais comum e o mais caro, porque também derruba Alegria e Obediência. Quando aparecer o balão de banheiro, leve o parceiro a um banheiro ou use um Port. Potty.</p>
+<aside class="caixa port"><span class="rotulo">No port</span><p>O port mostra os descuidos na tela de status, então você sabe quanto falta para o limite de cada Digimon.</p></aside></div>
+  <p class="fonte"><span class="rotulo">Onde está no código</span>decomp/src/main/partner_impl.c — handleWildPoop, tickHungerMechanics, tickSleepMechanics</p>
+</article>
+<nav class="sumario" aria-label="Outros artigos"><span class="rotulo">Por dentro do jogo</span><ol><li><a href="escolha-da-evolucao.html"><span>Evolução</span>Como o jogo escolhe a evolução</a></li><li><a href="evolucoes-especiais.html"><span>Evolução</span>As evoluções que não estão na Tabela</a></li><li><a href="elogiar-e-repreender.html"><span>Cuidados</span>Elogiar e repreender, em números</a></li><li><a href="treino-por-dentro.html"><span>Treino</span>O que muda o ganho de um treino</a></li><li><a href="roleta-do-bonus-try.html"><span>Treino</span>A roleta do Bonus Try</a></li><li><a href="curiosidades.html"><span>Curiosidades</span>Curiosidades do código</a></li><li aria-current="page"><a href="descuidos.html"><span>Cuidados</span>O que conta como descuido</a></li><li><a href="nivel-de-tamer.html"><span>Vida e renascimento</span>Para que serve o nível de Tamer</a></li><li><a href="hora-de-dormir.html"><span>Cuidados</span>A hora de dormir de cada Digimon</a></li><li><a href="fome-e-comida.html"><span>Cuidados</span>Fome, peso e o que cada comida faz</a></li><li><a href="machucado-e-doente.html"><span>Cuidados</span>Machucado e doente</a></li><li><a href="conta-do-dano.html"><span>Batalha</span>A conta do dano</a></li><li><a href="aprender-tecnicas.html"><span>Batalha</span>Como se aprende uma técnica</a></li><li><a href="relogio-da-vila.html"><span>Aventura</span>O relógio de File City</a></li><li><a href="teste-do-jijimon.html"><span>Vida e renascimento</span>O teste do Jijimon, resposta por resposta</a></li><li><a href="mais-curiosidades.html"><span>Curiosidades</span>Mais curiosidades do código</a></li></ol></nav>
+</div>
+<a class="proximo janela" href="nivel-de-tamer.html"><span class="rotulo">Próximo</span><b>Para que serve o nível de Tamer</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>

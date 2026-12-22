@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="O jogo de 1999 pensa 20 vezes por segundo. Fazer a imagem andar a 60 sem mudar nenhuma regra levou várias rodadas, e terminou num cocô tremendo.">
+<title>De 20 para 60, sem mexer no tempo · Bastidores · Digimon World Renascer</title>
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.32.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html" aria-current="page">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Bastidores</a> / De 20 para 60, sem mexer no tempo</p>
+<article class="artigo janela diario tema-rosa" data-abre>
+  <header class="diario-cabeca">
+    <div><span class="tag">Imagem</span><time>3 dez. 2026</time>
+      <h1>De 20 para 60, sem mexer no tempo</h1><p class="linha-fina">O jogo de 1999 pensa 20 vezes por segundo. Fazer a imagem andar a 60 sem mudar nenhuma regra levou várias rodadas, e terminou num cocô tremendo.</p></div>
+    <figure class="polaroide"><img src="../img/bastidores/site-bastidores-fps60-capa.jpg" alt=""><figcaption>“Ficou perfeito, ficou muito bom”</figcaption></figure>
+  </header>
+  <div class="texto-artigo"><p>O Digimon World calcula tudo <b>20 vezes por segundo</b>: o passo do Tamer, a fome, o relógio. Vinte desses cálculos são um minuto no relógio do jogo. Acelerar essa conta aceleraria também o dia, a fome e a vida do parceiro.</p>
+<p>A solução foi deixar a conta em paz e mudar só o desenho. Entre um cálculo e o próximo, o port desenha <b>três imagens</b>, com tudo um pouco mais adiante em cada uma. As regras continuam a 20; os olhos veem 60.</p>
+<h2 id="uma-rodada-um-defeito">Uma rodada, um defeito</h2>
+<p>A primeira versão jogável já empolgou:</p>
+<blockquote class="fala"><p>“Gostei demais, parece mais fluido”</p><cite>Jefferson</cite></blockquote>
+<p>Mas havia micro travadas sempre que a câmera acompanhava o Tamer. O boneco estava liso; o tranco vinha do cenário.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-fps60-grafico.jpg" alt="O movimento da câmera, imagem por imagem. Em vermelho, os trancos; em verde, depois do conserto." loading="lazy"><figcaption>O movimento da câmera, imagem por imagem. Em vermelho, os trancos; em verde, depois do conserto.</figcaption></figure>
+<blockquote class="fala"><p>“Ficou bem liso”</p><cite>Jefferson</cite></blockquote>
+<p>O teste seguinte trouxe mais dois defeitos: um item no chão que tremia e um <b>quadrado preto</b> piscando no canto da tela.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-fps60-quadrado.jpg" alt="A captura que o Jefferson mandou, com o quadrado preto atrás do relógio." loading="lazy"><figcaption>A captura que o Jefferson mandou, com o quadrado preto atrás do relógio.</figcaption></figure>
+<p>Com os dois resolvidos, veio a aprovação:</p>
+<blockquote class="fala"><p>“Ficou perfeito, ficou muito bom”</p><cite>Jefferson</cite></blockquote>
+<p>O campo saiu a 60 na <b>versão 1.20.0</b>; as batalhas e as cenas, na <b>1.21.0</b>. Menus e escurecimentos ficaram no ritmo original.</p>
+<h2 id="o-ltimo-a-tremer">O último a tremer</h2>
+<p>Duas semanas depois, a <b>1.30.0</b> corrigiu uma falha que derrubava o campo para 20 imagens mesmo com a placa de vídeo folgada. Com o jogo segurando os 60, o Jefferson notou outra coisa: <b>o cocô tremia</b> quando o Tamer andava.</p>
+<p>O modelo do cocô é todo feito de peças semitransparentes, e elas tinham ficado de fora das três imagens. O chão deslizava; o cocô esperava parado e pulava para alcançar.</p>
+<figure class="foto"><img src="../img/bastidores/site-bastidores-fps60-coco.jpg" alt="Seis imagens seguidas. Em cima, antes: o cocô fica parado e pula. Embaixo, depois: ele acompanha o chão." loading="lazy"><figcaption>Seis imagens seguidas. Em cima, antes: o cocô fica parado e pula. Embaixo, depois: ele acompanha o chão.</figcaption></figure>
+<p>A primeira correção valia para tudo o que é transparente e entortava os efeitos dos golpes na batalha. A que ficou vale só para os objetos fixos do mapa. Saiu na <b>1.30.1</b>.</p></div>
+</article>
+<a class="proximo janela" href="treino-em-serie.html"><span class="rotulo">Próxima história</span><b>Treinar sem sofrer</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.32.0</span></footer>
+</body>
+</html>
