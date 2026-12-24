@@ -423,3 +423,16 @@ section > .cabeca-secao > p { max-width: 70ch; }
 .caminhos.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .caminhos.tres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .caminhos.tres { grid-template-columns: minmax(0, 1fr); } }
+
+/* Recados */
+.form-recado { margin-top: 18px; max-width: 640px; }
+.form-recado label { display: block; font-weight: 700; margin-top: 12px; }
+.form-recado input, .form-recado textarea { display: block; width: 100%; margin-top: 4px; padding: 9px 11px; font: inherit; background: var(--branco); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 3px; }
+.form-recado textarea { resize: vertical; }
+.form-recado button { cursor: pointer; }
+.form-recado button:disabled { opacity: .6; cursor: wait; }
+.form-recado .armadilha { position: absolute; left: -9999px; }
+.recado { background: var(--branco); border: 2px solid var(--tinta); border-radius: 4px; padding: 16px 20px; margin-top: 14px; overflow-wrap: anywhere; }
+.recado h3 small { margin-left: 10px; font: .72rem var(--mono); color: var(--suave); }
+.recado p { margin-top: 6px; white-space: pre-line; }
+.recado .resposta { border-left: 4px solid var(--amarelo); padding-left: 12px; color: var(--suave); }

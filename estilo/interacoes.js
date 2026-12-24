@@ -127,3 +127,13 @@ if (arvore) {
   const pedido = Object.keys(rotas).find((i) => rotas[i].u.endsWith(`/${location.hash.slice(1)}.html`));
   if (pedido) escolher(pedido);
 }
+
+// Total de visitas no rodapé (GoatCounter). Fica escondido se o contador não responder.
+fetch("https://renascer-dw.goatcounter.com/counter/TOTAL.json")
+  .then((r) => (r.ok ? r.json() : Promise.reject()))
+  .then(({ count }) => {
+    const e = document.getElementById("visitas");
+    e.textContent = `${count} visitas`;
+    e.hidden = false;
+  })
+  .catch(() => {});
