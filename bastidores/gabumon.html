@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Um modelo novo para o parceiro azul e branco: das duas imagens de referência ao Green Gym, com o pé arrastado, os pontinhos pretos e o branco do treino no meio do caminho.">
+<title>Gabumon: a reconstrução, passo a passo · Bastidores · Digimon World Renascer</title>
+<link rel="icon" type="image/png" sizes="64x64" href="../icone.png">
+<link rel="apple-touch-icon" href="../icone-grande.png">
+<link rel="stylesheet" href="../estilo/site.css">
+<script src="../estilo/interacoes.js" defer></script>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+<a class="marca" href="../index.html"><i aria-hidden="true"></i>Renascer <small>v1.58.0</small></a>
+<nav aria-label="Navegação principal"><a href="../index.html">Início</a><a href="../digidex/index.html">Digidex</a><a href="../arvore/index.html">Árvore</a><a href="../tecnicas/index.html">Técnicas</a><a href="../por-dentro/index.html">Por dentro</a><a href="../galeria/index.html">Galeria</a><a href="../bastidores/index.html" aria-current="page">Bastidores</a><a href="../versoes/index.html">Versões</a><a href="../vem-ai/index.html">O que vem</a><a href="../testar/index.html">Quero testar</a><a href="../recados/index.html">Recados</a></nav>
+</div></header>
+<main>
+<p class="trilha"><a href="../index.html">Início</a> / <a href="index.html">Bastidores</a> / Gabumon: a reconstrução, passo a passo</p>
+<article class="artigo janela diario tema-rosa" data-abre>
+  <header class="diario-cabeca">
+    <div><span class="tag">No jogo</span><time>27 dez. 2026</time>
+      <h1>Gabumon: a reconstrução, passo a passo</h1><p class="linha-fina">Um modelo novo para o parceiro azul e branco: das duas imagens de referência ao Green Gym, com o pé arrastado, os pontinhos pretos e o branco do treino no meio do caminho.</p></div>
+    <figure class="polaroide"><img src="../img/bastidores/gabumon-cartoon-capa.jpg" alt=""><figcaption>“Os modelos novos pode deixar que vou fazer um a um, igual eu fiz o agumon.”</figcaption></figure>
+  </header>
+  <div class="texto-artigo"><p>Depois do Agumon, é a vez do Gabumon ganhar um modelo novo. Esta é a história inteira, com o que deu certo e o que não deu.</p>
+<aside class="caixa port"><span class="rotulo">No port</span><p>O Gabumon novo foi aprovado e <b>está no jogo desde a versão 1.36.0</b>. O que vem abaixo é o caminho até lá.</p></aside>
+<figure class="foto"><video src="../img/bastidores/gabumon-cartoon-refinado.mp4" poster="../img/bastidores/gabumon-cartoon-refinado.jpg" width="1600" height="358" controls muted loop playsinline preload="none" aria-label="O estado atual, no Green Gym: o original de 1999, a primeira versão em jogo e a refinada."></video><figcaption>O estado atual, no Green Gym: o original de 1999, a primeira versão em jogo e a refinada.</figcaption></figure>
+<h2 id="onde-tudo-come-a-duas-imagens">Onde tudo começa: duas imagens</h2>
+<p>O ponto de partida é o próprio Gabumon do PlayStation, fotografado de frente e de perfil. São essas vistas que viram uma escultura 3D na ferramenta de IA.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-referencias.jpg" alt="As referências, tiradas do modelo original." loading="lazy"><figcaption>As referências, tiradas do modelo original.</figcaption></figure>
+<h2 id="uma-est-tua-n-o-anda">Uma estátua não anda</h2>
+<p>O que sai da ferramenta é uma estátua: bonita, mas parada. Para virar parceiro, ela precisa vestir o esqueleto do jogo de 1999 e obedecer às mesmas <b>44 animações</b> do original, do passo à defesa e aos golpes.</p>
+<p>Cada ponto da malha recebe um "peso": quanto ele segue cada osso. É como dizer que a pele do cotovelo obedece metade ao braço e metade ao antebraço. Se um peso vai para o osso errado, a pele estica como chiclete.</p>
+<figure class="foto"><video src="../img/bastidores/gabumon-cartoon-primeira-tentativa.mp4" poster="../img/bastidores/gabumon-cartoon-primeira-tentativa.jpg" width="1280" height="720" controls muted loop playsinline preload="none" aria-label="As primeiras tentativas: original, modelo recém-convertido e a primeira correção."></video><figcaption>As primeiras tentativas: original, modelo recém-convertido e a primeira correção.</figcaption></figure>
+<h2 id="o-p-que-ia-junto-com-a-m-o">O pé que ia junto com a mão</h2>
+<p>O defeito que mais aparecia: o Gabumon fica com os braços pendurados perto dos pés, e o programa, olhando só a distância, entendeu que um pedaço do <b>pé</b> pertencia ao <b>braço</b>. Quando a mão subia, o pé ia atrás, numa faixa amarela esticada.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-quem-puxa.jpg" alt="O diagnóstico. As cores mostram qual osso manda em cada região; os pontos vermelhos são braço onde não existe braço." loading="lazy"><figcaption>O diagnóstico. As cores mostram qual osso manda em cada região; os pontos vermelhos são braço onde não existe braço.</figcaption></figure>
+<p>A primeira ideia foi simples: apagar o peso de braço dos 292 pontos do pé. <b>Piorou.</b> O rasgo só mudou de lugar, para a fronteira entre o ponto corrigido e o vizinho.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-piorou.jpg" alt="A tentativa rejeitada. Em vermelho, a parte esticada: antes e depois. Os números do &quot;depois&quot; ficaram maiores." loading="lazy"><figcaption>A tentativa rejeitada. Em vermelho, a parte esticada: antes e depois. Os números do "depois" ficaram maiores.</figcaption></figure>
+<p>A solução veio de mudar a pergunta. Em vez de "o que está perto da mão?", passou a ser "o que está <b>ligado</b> à mão pela superfície?". O programa caminha pela pele a partir da mão, como quem segue um tecido costurado, mantém o peso só até onde um braço alcança e desmancha a fronteira aos poucos.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-corrigiu.jpg" alt="Original, estratégia A e estratégia B. A B venceu." loading="lazy"><figcaption>Original, estratégia A e estratégia B. A B venceu.</figcaption></figure>
+<div class="rolar"><table class="tabela"><thead><tr><th class="">Medida nas 44 animações</th><th class="n">Antes</th><th class="n">Depois</th></tr></thead><tbody><tr><td class="">Animações com alerta de esticamento</td><td class="n">32</td><td class="n">19</td></tr><tr><td class="">Trechos da malha esticados além de 10%</td><td class="n">4.719</td><td class="n">518</td></tr><tr><td class="">Pior esticamento, em % da altura</td><td class="n">28,7</td><td class="n">20,7</td></tr><tr><td class="">Animações em que o pico piorou</td><td class="n"></td><td class="n">0</td></tr></tbody></table></div>
+<figure class="foto"><video src="../img/bastidores/gabumon-cartoon-lado-a-lado.mp4" poster="../img/bastidores/gabumon-cartoon-lado-a-lado.jpg" width="1280" height="720" controls muted loop playsinline preload="none" aria-label="Dois minutos lado a lado, com as mesmas animações sincronizadas: caminhada, corrida, defesa, dano e golpes."></video><figcaption>Dois minutos lado a lado, com as mesmas animações sincronizadas: caminhada, corrida, defesa, dano e golpes.</figcaption></figure>
+<p>Os 19 alertas que sobraram vêm de só <b>12 pedacinhos da malha</b>, na axila e sob o braço. Nas imagens ampliadas, quase todos aparecem apenas na medição, não no olho.</p>
+<h2 id="no-green-gym">No Green Gym</h2>
+<p>Aí veio a prova de verdade: o modelo dentro do jogo, ao lado do Tamer remasterizado, andando, correndo, comendo, treinando e dormindo.</p>
+<figure class="foto"><video src="../img/bastidores/gabumon-cartoon-green-gym.mp4" poster="../img/bastidores/gabumon-cartoon-green-gym.jpg" width="1600" height="516" controls muted loop playsinline preload="none" aria-label="A primeira vez no jogo: o original à esquerda e o novo à direita."></video><figcaption>A primeira vez no jogo: o original à esquerda e o novo à direita.</figcaption></figure>
+<p>Funcionou tudo, sem travar e com o mesmo FPS. Mas o cenário mostrou três coisas que o estúdio escondia: <b>cores fortes demais</b>, <b>pontinhos pretos</b> e um <b>brilho branco</b> cobrindo o parceiro no treino.</p>
+<h2 id="cores">Cores</h2>
+<p>Medindo os pixels na tela, o novo estava de 30 a 35% mais claro e saturado que o original. A textura foi levada a cerca de dois terços do caminho: perto do Gabumon de sempre, sem perder o ar de desenho.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-gym-original.jpg" alt="O original de 1999." loading="lazy"><figcaption>O original de 1999.</figcaption></figure>
+<figure class="comparar" style="--corte:50%;aspect-ratio:1260/342">
+<img src="../img/bastidores/gabumon-cartoon-gym-depois.jpg" alt="Depois"><img class="antes" src="../img/bastidores/gabumon-cartoon-gym-antes.jpg" alt="Antes">
+<span class="lado esq">Antes</span><span class="lado dir">Depois</span><i class="alca" aria-hidden="true"></i>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar Antes e Depois"></figure>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-gym-agumon.jpg" alt="Para comparar o clima: o Agumon novo, já aprovado, na mesma cena." loading="lazy"><figcaption>Para comparar o clima: o Agumon novo, já aprovado, na mesma cena.</figcaption></figure>
+<h2 id="os-pontinhos-pretos">Os pontinhos pretos</h2>
+<p>A "pele" de um modelo 3D é uma imagem recortada em centenas de retalhos. A do Gabumon tinha os retalhos sobre um <b>fundo preto</b>, sem margem: nas emendas, um pouco do preto vazava para o bicho.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-textura.jpg" alt="A textura aberta. Parece uma colcha de retalhos, e é isso mesmo." loading="lazy"><figcaption>A textura aberta. Parece uma colcha de retalhos, e é isso mesmo.</figcaption></figure>
+<p>Para ter certeza de que a culpa não era da forma nem da luz, o modelo foi pintado de uma cor só. O pontinho sumiu: era pintura. A correção preenche o fundo com a cor do retalho vizinho e apaga as sobras escuras.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-retalho.jpg" alt="O mesmo pedaço da textura, ampliado." loading="lazy"><figcaption>O mesmo pedaço da textura, ampliado.</figcaption></figure>
+<h2 id="o-branco-do-treino">O branco do treino</h2>
+<p>No treino, a poeira do aparelho deixava o Gabumon esbranquiçado. O motivo: o jogo desenha as coisas em fila, da mais distante para a mais próxima, e o modelo novo entrava inteiro na fila pela posição <b>dos pés</b>. Qualquer poeira um pouco à frente dos pés era pintada por cima do corpo todo.</p>
+<aside class="caixa codigo"><span class="rotulo">No código original</span><p>O PlayStation não tem profundidade por pixel: cada peça entra numa lista ordenada pela distância, a "ordering table". O modelo de 1999 entra peça por peça; o novo, de uma vez só.</p></aside>
+<p>Com um pequeno ajuste de posição na fila, só para o modelo novo, os efeitos continuam em volta e não por cima.</p>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-treino.jpg" alt="No treino: original, antes e depois." loading="lazy"><figcaption>No treino: original, antes e depois.</figcaption></figure>
+<h2 id="o-que-faltava-naquele-momento">O que faltava naquele momento</h2>
+<p>A boca, os testes de batalha e mapas e a aprovação vieram depois: veja <a href="oficina.html">a oficina</a>.</p>
+<ul class="lista"><li><b>Boca e dentes:</b> separar mandíbula, dentes e focinho para eles se mexerem ainda é experimental.</li><li><b>Axila:</b> os últimos trechos que esticam.</li><li><b>Batalha e outros mapas:</b> ainda não foram testados com ele.</li><li><b>A decisão final:</b> olhar, jogar e aprovar antes de ir para o jogo de todo mundo.</li></ul>
+<figure class="foto"><img src="../img/bastidores/gabumon-cartoon-boca.jpg" alt="O estudo da boca, no Agumon e no Gabumon: mandíbula em laranja, dentes em rosa." loading="lazy"><figcaption>O estudo da boca, no Agumon e no Gabumon: mandíbula em laranja, dentes em rosa.</figcaption></figure></div>
+</article>
+<a class="proximo janela" href="seis-ultimates.html"><span class="rotulo">Próxima história</span><b>Seis novos Ultimates</b></a>
+</main>
+<footer class="rodape"><span>Projeto pessoal de fã, sem fins comerciais. Digimon pertence à Bandai Namco e à Toei Animation.</span>
+<span>Dados gerados do próprio jogo · versão 1.58.0</span>
+<span id="visitas" hidden></span></footer>
+<script data-goatcounter="https://renascer-dw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
